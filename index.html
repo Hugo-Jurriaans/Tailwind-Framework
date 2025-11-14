@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Tailwind CSS Project</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <div class="bg-green-600 text-center text-lg">
+        <p class="font-normal text-white underline p-4"><span class="font-bold">Get 50% Off: </span>Best deal of the
+            year -></p>
+    </div>
+    <nav class="flex flex-row items-center justify-between p-2 sticky">
+        <div class="flex-row flex">
+            <div class="bg-orange-500 rounded-full ms-8 me-4 p-4">
+                <p></p>
+            </div>
+            <div class="flex flex-row justify-end items-center">
+                <div class="flex flex-row">
+                    <p class="px-2">For You</p>
+                    <p class="px-2">For Business</p>
+                    <p class="px-2">For Providers</p>
+                    <p class="px-2">Our Plans</p>
+                    <p class="px-2">Resources</p>
+                    <p class="px-2">About</p>
+                </div>
+            </div>
+        </div>
+        <div class="flex flex-row items-center">
+            <p class="px-2">Log in</p>
+            <p class="px-2">Help</p>
+            <div class="bg-blue-600 rounded-full p-3 me-4 ms-3 px-5 text-white font-bold">
+                <p>Get 50% off</p>
+            </div>
+        </div>
+    </nav>
+
+    <div class="p-8 flex flex-row justify-around items-center"
+        style="background-image: linear-gradient(to bottom, #fdc700, #ff8904);">
+        <div class="flex flex-col justify-start">
+            <h1 class="font-bold text-5xl">50% off a year of <br> Headspace</h1> <br>
+            <p>Our best price for a happier year, limited time only.</p> <br>
+            <div class="text-center bg-blue-600 rounded-full p-3 me-4 px-5 text-white font-bold" style="width: 150px">
+                <p>Get 50% off</p>
+            </div> <br>
+            <p class="text-xs">50% off your first year, then subscription will renew at full price.</p>
+            <p class="text-xs size-sm underline">Terms & Conditions Cancel Anytime</p>
+        </div>
+        <div class="flex flex-col">
+            <img class="rounded-lg" src="Logo.png" style="width: 450px; height: 450px;" alt="Logo">
+        </div>
+    </div>
+    <div class="text-center font-bold mt-20">
+        <h1 class="text-2xl">What kind of headspace are you looking for?</h1> <br>
+    </div>
+    <div class="flex flex-col">
+        <div class="flex flex-row justify-center mb-5">
+            <div class="border-2 rounded-lg border-stone-300 mx-2 w-95 flex flex-row justify-between">
+                <p class="py-5 px-2">Stress less</p>
+                <img src="Arrow.png" alt="Pijl">
+            </div>
+            <div class="border-2 rounded-lg border-stone-300 mx-2 w-95 flex flex-row justify-between">
+                <p class="py-5 px-2">Sleep soundly</p>
+                <img src="Arrow.png" alt="Pijl">
+            </div>
+            <div class="border-2 rounded-lg border-stone-300 mx-2 w-95 flex flex-row justify-between">
+                <p class="py-5 px-2">Manage anxiety</p>
+                <img src="Arrow.png" alt="Pijl">
+            </div>
+        </div>
+        <div class="flex flex-row justify-center">
+            <div class="border-2 rounded-lg border-stone-300 mx-2 w-95 flex flex-row justify-between">
+                <p class="py-5 px-2">Process thoughts</p>
+                <img src="Arrow.png" alt="Pijl">
+            </div>
+            <div class="border-2 rounded-lg border-stone-300 mx-2 w-95 flex flex-row justify-between">
+                <p class="py-5 px-2">Practice meditation</p>
+                <img src="Arrow.png" alt="Pijl">
+            </div>
+            <div class="border-2 rounded-lg border-stone-300 mx-2 w-95 flex flex-row justify-between">
+                <p class="py-5 px-2">Start therapy</p>
+                <img src="Arrow.png" alt="Pijl">
+            </div>
+        </div>
+    </div>
+    <div class="mt-20 text-center">
+        <h1 class="font-bold text-5xl">The mental health app for <br> every moment</h1> <br>
+    </div>
+    <div class="flex flex-row justify-center mb-5">
+        <button onclick="showhide1()" class="mx-4 bg-stone-100 px-4 py-3 font-bold rounded-full">
+            AI guidance
+        </button>
+        <button onclick="showhide2()" class="mx-4 bg-stone-100 px-4 py-3 font-bold rounded-full">
+            Guided meditations
+        </button>
+        <button onclick="showhide3()" class="mx-4 bg-stone-100 px-4 py-3 font-bold rounded-full">
+            Sleep resources
+        </button>
+        <button onclick="showhide4()" class="mx-4 bg-stone-100 px-4 py-3 font-bold rounded-full">
+            Expert-led programs
+        </button>
+        <button onclick="showhide5()" class="mx-4 bg-stone-100 px-4 py-3 font-bold rounded-full">
+            Online therapy
+        </button>
+    </div>
+    <div id="flashcard1" style="display: block; background-color: #FFCE00;"
+        class="mx-7 mb-40 p-15 rounded-lg flex flex-row items-center">
+        <img class="h-90 w-75" src="Yellow.png" alt="yellow">
+    </div>
+    <div id="flashcard2" style="display: none; background-color: #FFA1CC;" class="mx-7 mb-40 h-500 p-15 rounded-lg">
+        <img class="h-90 w-60" src="Pink.png" alt="pink">
+    </div>
+    <div id="flashcard3" style="display: none; background-color: #3B197F;"
+        class="mx-7 mb-40 p-15 rounded-lg text-white">
+        <img class="h-90 w-110" src="Indigo.png" alt="indigo">
+    </div>
+    <div id="flashcard4" style="display: none; background-color: #02873E;"
+        class="mx-7 mb-40 p-15 rounded-lg text-white">
+        <img class="h-90 w-100" src="Green.png" alt="Green">
+    </div>
+    <div id="flashcard5" style="display: none; background-color: #0061EF;"
+        class="mx-7 mb-40 p-15 rounded-lg text-white">
+        <img class="h-90 w-95" src="Blue.png" alt="Blue">
+    </div>
+</body>
+</html>
